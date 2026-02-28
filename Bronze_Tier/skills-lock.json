@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "browsing-with-playwright": {
+      "source": "panaversity/claude-code-skills-lab",
+      "sourceType": "github",
+      "computedHash": "6be84cc9cfbebb1d08216c7404a92cc2538729e751e4fc0d6b0c18cc1b1e74de"
+    }
+  }
+}

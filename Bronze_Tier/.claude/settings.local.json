@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python:*)",
+      "Bash(dir AI_Employee_Vault:*)",
+      "Bash(powershell Get-ChildItem -Path 'AI_Employee_Vault' -Recurse:*)",
+      "Bash(dir:*)",
+      "Bash(powershell:*)",
+      "Bash(taskkill:*)"
+    ]
+  }
+}
